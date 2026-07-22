@@ -4,15 +4,14 @@ import { HashRouter } from 'react-router-dom';
 import App from './App';
 import './index.css';
 if ('serviceWorker' in navigator) {
-window.addEventListener('load', () => {
-navigator.serviceWorker.register('./sw.js').catch(() => {});
-});
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js').catch(() => {});
+  });
 }
 ReactDOM.createRoot(document.getElementById('root')!).render(
-<React.StrictMode>
-<HashRouter>
-<App />
-</HashRouter>
-</React.StrictMode>
+  <React.StrictMode>
+    <HashRouter>
+      <App />
+    </HashRouter>
+  </React.StrictMode>
 );
-```
